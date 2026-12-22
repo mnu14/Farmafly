@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "07ea1d2c-91dd-4e70-b63e-4abd1e9dbce2",
+	"author": "GIP Farmafly",
+	"description": {
+		"": "Kruisboog v4: animatie en video (veren buigen mee)"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

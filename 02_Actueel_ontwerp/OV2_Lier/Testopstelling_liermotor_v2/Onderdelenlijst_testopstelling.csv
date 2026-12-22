@@ -1,0 +1,71 @@
+groep;onderdeel;maakwijze
+Lier_v4/Trommel;naaf_kegel_M6_TE_METEN;gemaakt: 3D-geprint PETG
+Lier_v4/Trommel;trommel;gemaakt: 3D-geprint PETG
+Lier_v4/Trommel;koppelschijf_met_penhuis;gemaakt: 3D-geprint PETG
+Lier_v4/Trommel;knop;gemaakt: 3D-geprint PETG
+Lier_v4/Trommel;pen_d5x69,5_staal;gemaakt: staal, op school
+Lier_v4/Trommel;dwarspen_d2x12_staal;gemaakt: staal, op school
+Lier_v4/Trommel;stelring_d5_DIN705;gekocht
+Lier_v4/Trommel;drukveer_geprint_schroefveer;gemaakt: 3D-geprint PETG
+Lier_v4/Trommel;sluitring_M6;van de motor
+Lier_v4/Trommel;moer_M6;van de motor
+Lier_v4/Trommel;ISO7380_M3x12_1;gekocht
+Lier_v4/Trommel;ISO7380_M3x12_2;gekocht
+Lier_v4/Trommel;ISO7380_M3x12_3;gekocht
+Lier_v4/Motor;motor_Bosch_058DHP_24V_plaatshouder;heb je al (vorm is een plaatshouder)
+Lier_v4/Motor;motoras_kegel_M6_plaatshouder;deel van de motor
+Lier_v4/Motorbok;motorbok;gemaakt: 3D-geprint PETG
+Lier_v4/Motorbok;DIN7984_M6x16_motor_1;gekocht
+Lier_v4/Motorbok;DIN7984_M6x16_motor_2;gekocht
+Lier_v4/Motorbok;DIN7984_M6x16_motor_3;gekocht
+Lier_v4/Motorbok;ISO4762_M6x25_voet_1;gekocht
+Lier_v4/Motorbok;ISO4762_M6x25_voet_2;gekocht
+Lier_v4/Motorbok;ISO4762_M6x25_voet_3;gekocht
+Lier_v4/Motorbok;ISO4762_M6x25_voet_4;gekocht
+Lier_v4/Motorbok;ISO4032_M6_voet_1;gekocht
+Lier_v4/Motorbok;ISO4032_M6_voet_2;gekocht
+Lier_v4/Motorbok;ISO4032_M6_voet_3;gekocht
+Lier_v4/Motorbok;ISO4032_M6_voet_4;gekocht
+Testplaat;testplaat_multiplex_18;gemaakt: multiplex 18 mm, gezaagd en geboord
+Meetkatrol;katrolwiel_meetkatrol;zoals bij de grondkatrol van het slot
+Meetkatrol;608-2RS_meetkatrol;zoals bij de grondkatrol van het slot
+Meetkatrol;ISO4014_M8x40_meetkatrol;zoals bij de grondkatrol van het slot
+Meetkatrol;ISO4032_M8_meetkatrol;zoals bij de grondkatrol van het slot
+Meetkatrol;spacer_meetkatrol_1;zoals bij de grondkatrol van het slot
+Meetkatrol;spacer_meetkatrol_2;zoals bij de grondkatrol van het slot
+Meetkatrol;katrolsteun;gemaakt: 3D-geprint PETG, 100 % rond de as
+Meetkatrol;ISO4762_M6x25_steun_1;gekocht
+Meetkatrol;ISO4032_M6_steun_1;gekocht
+Meetkatrol;ISO4762_M6x25_steun_2;gekocht
+Meetkatrol;ISO4032_M6_steun_2;gekocht
+Meetkatrol;ISO4762_M6x25_steun_3;gekocht
+Meetkatrol;ISO4032_M6_steun_3;gekocht
+Meetkatrol;ISO4762_M6x25_steun_4;gekocht
+Meetkatrol;ISO4032_M6_steun_4;gekocht
+Touw_en_last;hijstouw_test;gekocht: touw Ø3
+Touw_en_last;hijstouw_op_trommel;gekocht: touw Ø3
+Touw_en_last;S_haak;gekocht
+Touw_en_last;emmer_5l;gekocht (of een emmer van thuis)
+Touw_en_last;hengsel_emmer;deel van de emmer
+Touw_en_last;gewicht_1;gekocht of geleend: gewogen schijf
+Touw_en_last;gewicht_2;gekocht of geleend: gewogen schijf
+Touw_en_last;gewicht_3;gekocht of geleend: gewogen schijf
+Meten;meetlat_1m;gekocht: houten of aluminium lat met mm-verdeling
+Meten;voet_meetlat;gemaakt: 3D-geprint PETG
+Meten;vangbak_met_schuim;doos met schuim, vangt de emmer op
+Meten;schuim_in_vangbak;schuimrubber of oude kussens
+Meten;magneet_d6x2_op_koppelschijf;gekocht: neodymium, vastlijmen op de rand
+Meten;houder_hallsensor;gemaakt: 3D-geprint PETG
+Meten;hallsensor_A3144_print;gekocht: hallsensor-module
+Elektronica;meetbakje;gemaakt: 3D-geprint PETG
+Elektronica;Arduino_Nano_33_IoT_plaatshouder;heb je al
+Elektronica;ACS712_20A_plaatshouder;gekocht
+Elektronica;zekeringhouder_5x20_plaatshouder;gekocht: zekering 5 A traag
+Elektronica;voeding_24V_plaatshouder;van school of gekocht: 24 V, minstens 5 A
+Omgeving;tafelblad;tafel van de klas
+Omgeving;tafelpoot_1;tafel van de klas
+Omgeving;tafelpoot_2;tafel van de klas
+Omgeving;tafelpoot_3;tafel van de klas
+Omgeving;tafelpoot_4;tafel van de klas
+Omgeving;lijmklem_1;van school
+Omgeving;lijmklem_2;van school

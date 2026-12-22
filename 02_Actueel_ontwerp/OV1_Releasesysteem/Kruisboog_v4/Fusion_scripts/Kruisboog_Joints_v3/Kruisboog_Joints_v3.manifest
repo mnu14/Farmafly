@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "072a8349-48b5-4398-b433-b272a4580dcf",
+	"author": "GIP Kruisboog",
+	"description": {
+		"": "Kruisboog-release v3: joints en limieten"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

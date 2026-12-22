@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "44446a60-cf1c-4aa1-b0e0-74e972a884ec",
+	"author": "GIP Farmafly",
+	"description": {
+		"": "Armslot v12: animatie en video (veren bewegen mee)"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

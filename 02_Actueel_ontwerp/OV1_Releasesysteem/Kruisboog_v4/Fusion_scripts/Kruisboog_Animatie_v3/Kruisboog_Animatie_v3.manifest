@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "1f7032da-47e3-4f3f-b1e1-7208e9bc4e21",
+	"author": "GIP Kruisboog",
+	"description": {
+		"": "Kruisboog-release v3: animatie en video"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "10a23d77-300c-4ab4-9115-95b5ac818a79",
+	"author": "GIP Farmafly",
+	"description": {
+		"": "Kruisboog v4: joints en limieten"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

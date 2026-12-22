@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "e36d59cc-8619-4a2e-8c68-4737beb19df9",
+	"author": "GIP Farmafly",
+	"description": {
+		"": "Kruisboog v4: stand voor een foto (veren buigen mee)"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

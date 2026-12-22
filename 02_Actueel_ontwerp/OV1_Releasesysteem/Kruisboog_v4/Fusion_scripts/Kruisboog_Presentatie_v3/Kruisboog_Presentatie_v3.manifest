@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "8fadccb2-9aa2-4517-b708-3e36de19b301",
+	"author": "GIP Kruisboog",
+	"description": {
+		"": "Kruisboog-release v3: presentatie en video zonder joints"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

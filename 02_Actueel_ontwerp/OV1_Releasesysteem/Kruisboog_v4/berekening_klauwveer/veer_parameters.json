@@ -1,0 +1,23 @@
+{
+ "t": 0.8,
+ "gv": 0.5,
+ "Wz": 20.2,
+ "n_poten": 14,
+ "b": 15.0,
+ "k": 0.129,
+ "L0": 38.82,
+ "H_vergrendeld": 20.22,
+ "H_open": 36.54,
+ "H_overslag": 19.58,
+ "F_vergrendeld": 2.4,
+ "F_open": 0.29,
+ "F_overslag": 2.48,
+ "sigma_vergrendeld": 14.6,
+ "sigma_open": 1.8,
+ "sigma_overslag": 15.1,
+ "LP": 20.58,
+ "TB": 3.2,
+ "restspleet_overslag": 0.37,
+ "restspleet_vergrendeld": 0.45,
+ "steek_vrij": 2.517
+}

@@ -1,0 +1,6 @@
+.DS_Store
+.vscode/
+__pycache__/
+video_frames/
+*.mp4
+*_log.txt

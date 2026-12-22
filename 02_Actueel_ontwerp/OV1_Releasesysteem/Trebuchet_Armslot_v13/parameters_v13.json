@@ -1,0 +1,36 @@
+{
+ "palveer": {
+  "t": 1.25,
+  "b": 1.9,
+  "a0": 245,
+  "r": 4.0,
+  "Lh": 6.0,
+  "F0": 0.207,
+  "d0": 3.16,
+  "eps_max": 0.0124,
+  "eps_rust": 0.0053,
+  "M_eind_per_veer": -1.16,
+  "dmax": 7.92
+ },
+ "frame_vrijloop_mm3": 408.3,
+ "touwveer": {
+  "t": 0.8,
+  "gv": 0.5,
+  "Wz": 14.0,
+  "b": 8.0,
+  "n_poten": 12,
+  "k": 0.2411,
+  "L0": 27.03,
+  "H_rust": 21.5,
+  "H_min": 17.0,
+  "F_rust": 1.333,
+  "F_max": 2.418,
+  "M_rust": 16.0,
+  "M_max_ca": 29.0,
+  "sigma_rust": 10.3,
+  "sigma_max": 18.7,
+  "r_hefboom": 12.0,
+  "H_huls_kamer": 23.8,
+  "x_stoter_tip": -41.5
+ }
+}

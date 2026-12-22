@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "c782dc96-ee50-43b9-a94e-4cb04e493f6f",
+	"author": "GIP Farmafly",
+	"description": {
+		"": "Armslot v12: joints en limieten"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

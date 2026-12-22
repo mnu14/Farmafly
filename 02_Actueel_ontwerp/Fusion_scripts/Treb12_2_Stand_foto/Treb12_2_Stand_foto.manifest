@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"id": "4cacd3cd-d25d-4c80-8529-d1a928e40d51",
+	"author": "GIP Farmafly",
+	"description": {
+		"": "Armslot v12: stand voor een foto (veren bewegen mee)"
+	},
+	"version": "1.0.0",
+	"runOnStartup": false,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

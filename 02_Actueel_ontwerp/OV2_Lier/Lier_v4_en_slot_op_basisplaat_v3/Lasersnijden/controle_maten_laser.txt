@@ -1,0 +1,280 @@
+Controle van de DXF-bestanden tegen build_plaat.py en tegen de BREP-geometrie (mm)
+onderdeel                          maat                                              gemeten     tekening  ok
+basisplaat_L1_boven.brep           nulpunt BREP x min = B[0] uit build_plaat.py    -250.0000    -250.0000  ja
+basisplaat_L1_boven.brep           nulpunt BREP y min = B[2]                        -72.0000     -72.0000  ja
+basisplaat_L1_boven.brep           dikte                                              6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            nulpunt: x min van de buitencontour                0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            nulpunt: y min van de buitencontour                0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            totale lengte (x)                                398.0000     398.0000  ja
+basisplaat_L1_boven.dxf            totale breedte (y)                               150.0000     150.0000  ja
+basisplaat_L1_boven.dxf            linkerrand slotgedeelte (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            rechterrand liergedeelte onderaan (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            einde van de sleuf (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            onderrand slotgedeelte (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            bovenrand liergedeelte (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            sleuf onderkant (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            sleuf bovenkant (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            sleuf: lengte                                     64.0000      64.0000  ja
+basisplaat_L1_boven.dxf            sleuf: breedte                                    17.0000      17.0000  ja
+basisplaat_L1_boven.dxf            sleuf: afstand tot de bovenrand                   25.5000      25.5000  ja
+basisplaat_L1_boven.dxf            aantal afrondingen in de buitencontour             6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L1_boven.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L1_boven.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L1_boven.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L1_boven.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L1_boven.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L1_boven.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L1_boven.dxf            aantal ronde gaten                                19.0000      19.0000  ja
+basisplaat_L1_boven.dxf            gat op (5,5; 5,5): x                               5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (5,5; 5,5): y                               5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (5,5; 5,5): diameter                        5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (5,5; 89): x                                5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (5,5; 89): y                               89.0000      89.0000  ja
+basisplaat_L1_boven.dxf            gat op (5,5; 89): diameter                         5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (24; 19): x                                24.0000      24.0000  ja
+basisplaat_L1_boven.dxf            gat op (24; 19): y                                19.0000      19.0000  ja
+basisplaat_L1_boven.dxf            gat op (24; 19): diameter                          6.6000       6.6000  ja
+basisplaat_L1_boven.dxf            gat op (24; 76): x                                24.0000      24.0000  ja
+basisplaat_L1_boven.dxf            gat op (24; 76): y                                76.0000      76.0000  ja
+basisplaat_L1_boven.dxf            gat op (24; 76): diameter                          6.6000       6.6000  ja
+basisplaat_L1_boven.dxf            gat op (60; 19): x                                60.0000      60.0000  ja
+basisplaat_L1_boven.dxf            gat op (60; 19): y                                19.0000      19.0000  ja
+basisplaat_L1_boven.dxf            gat op (60; 19): diameter                          6.6000       6.6000  ja
+basisplaat_L1_boven.dxf            gat op (105; 19): x                              105.0000     105.0000  ja
+basisplaat_L1_boven.dxf            gat op (105; 19): y                               19.0000      19.0000  ja
+basisplaat_L1_boven.dxf            gat op (105; 19): diameter                         6.6000       6.6000  ja
+basisplaat_L1_boven.dxf            gat op (106; 5,5): x                             106.0000     106.0000  ja
+basisplaat_L1_boven.dxf            gat op (106; 5,5): y                               5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (106; 5,5): diameter                        5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (124; 32): x                              124.0000     124.0000  ja
+basisplaat_L1_boven.dxf            gat op (124; 32): y                               32.0000      32.0000  ja
+basisplaat_L1_boven.dxf            gat op (124; 32): diameter                         5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (124; 144): x                             124.0000     124.0000  ja
+basisplaat_L1_boven.dxf            gat op (124; 144): y                             144.0000     144.0000  ja
+basisplaat_L1_boven.dxf            gat op (124; 144): diameter                        5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (127; 99): x                              127.0000     127.0000  ja
+basisplaat_L1_boven.dxf            gat op (127; 99): y                               99.0000      99.0000  ja
+basisplaat_L1_boven.dxf            gat op (127; 99): diameter                         4.5000       4.5000  ja
+basisplaat_L1_boven.dxf            gat op (127; 133): x                             127.0000     127.0000  ja
+basisplaat_L1_boven.dxf            gat op (127; 133): y                             133.0000     133.0000  ja
+basisplaat_L1_boven.dxf            gat op (127; 133): diameter                        4.5000       4.5000  ja
+basisplaat_L1_boven.dxf            gat op (178; 100): x                             178.0000     178.0000  ja
+basisplaat_L1_boven.dxf            gat op (178; 100): y                             100.0000     100.0000  ja
+basisplaat_L1_boven.dxf            gat op (178; 100): diameter                        4.5000       4.5000  ja
+basisplaat_L1_boven.dxf            gat op (178; 132): x                             178.0000     178.0000  ja
+basisplaat_L1_boven.dxf            gat op (178; 132): y                             132.0000     132.0000  ja
+basisplaat_L1_boven.dxf            gat op (178; 132): diameter                        4.5000       4.5000  ja
+basisplaat_L1_boven.dxf            gat op (225; 45): x                              225.0000     225.0000  ja
+basisplaat_L1_boven.dxf            gat op (225; 45): y                               45.0000      45.0000  ja
+basisplaat_L1_boven.dxf            gat op (225; 45): diameter                         8.5000       8.5000  ja
+basisplaat_L1_boven.dxf            gat op (225; 99): x                              225.0000     225.0000  ja
+basisplaat_L1_boven.dxf            gat op (225; 99): y                               99.0000      99.0000  ja
+basisplaat_L1_boven.dxf            gat op (225; 99): diameter                         8.5000       8.5000  ja
+basisplaat_L1_boven.dxf            gat op (326; 45): x                              326.0000     326.0000  ja
+basisplaat_L1_boven.dxf            gat op (326; 45): y                               45.0000      45.0000  ja
+basisplaat_L1_boven.dxf            gat op (326; 45): diameter                         8.5000       8.5000  ja
+basisplaat_L1_boven.dxf            gat op (326; 99): x                              326.0000     326.0000  ja
+basisplaat_L1_boven.dxf            gat op (326; 99): y                               99.0000      99.0000  ja
+basisplaat_L1_boven.dxf            gat op (326; 99): diameter                         8.5000       8.5000  ja
+basisplaat_L1_boven.dxf            gat op (392; 32): x                              392.0000     392.0000  ja
+basisplaat_L1_boven.dxf            gat op (392; 32): y                               32.0000      32.0000  ja
+basisplaat_L1_boven.dxf            gat op (392; 32): diameter                         5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            gat op (392; 144): x                             392.0000     392.0000  ja
+basisplaat_L1_boven.dxf            gat op (392; 144): y                             144.0000     144.0000  ja
+basisplaat_L1_boven.dxf            gat op (392; 144): diameter                        5.5000       5.5000  ja
+basisplaat_L1_boven.dxf            aantal zeskanten                                   0.0000       0.0000  ja
+basisplaat_L1_boven.dxf            netto oppervlakte DXF tegenover formule build_plaat.py (mm2)   44375.8928   44375.8928  ja
+basisplaat_L1_boven.dxf            netto oppervlakte DXF tegenover bovenvlak BREP (mm2)   44375.8928   44375.8928  ja
+basisplaat_L2.brep                 nulpunt BREP x min = B[0] uit build_plaat.py    -250.0000    -250.0000  ja
+basisplaat_L2.brep                 nulpunt BREP y min = B[2]                        -72.0000     -72.0000  ja
+basisplaat_L2.brep                 dikte                                              6.0000       6.0000  ja
+basisplaat_L2.dxf                  nulpunt: x min van de buitencontour                0.0000       0.0000  ja
+basisplaat_L2.dxf                  nulpunt: y min van de buitencontour                0.0000       0.0000  ja
+basisplaat_L2.dxf                  totale lengte (x)                                398.0000     398.0000  ja
+basisplaat_L2.dxf                  totale breedte (y)                               150.0000     150.0000  ja
+basisplaat_L2.dxf                  linkerrand slotgedeelte (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L2.dxf                  rechterrand liergedeelte onderaan (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L2.dxf                  einde van de sleuf (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L2.dxf                  onderrand slotgedeelte (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L2.dxf                  bovenrand liergedeelte (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L2.dxf                  sleuf onderkant (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L2.dxf                  sleuf bovenkant (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L2.dxf                  sleuf: lengte                                     64.0000      64.0000  ja
+basisplaat_L2.dxf                  sleuf: breedte                                    17.0000      17.0000  ja
+basisplaat_L2.dxf                  sleuf: afstand tot de bovenrand                   25.5000      25.5000  ja
+basisplaat_L2.dxf                  aantal afrondingen in de buitencontour             6.0000       6.0000  ja
+basisplaat_L2.dxf                  afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L2.dxf                  afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L2.dxf                  afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L2.dxf                  afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L2.dxf                  afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L2.dxf                  afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L2.dxf                  afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L2.dxf                  afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L2.dxf                  afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L2.dxf                  afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L2.dxf                  afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L2.dxf                  afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L2.dxf                  aantal ronde gaten                                19.0000      19.0000  ja
+basisplaat_L2.dxf                  gat op (5,5; 5,5): x                               5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (5,5; 5,5): y                               5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (5,5; 5,5): diameter                        5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (5,5; 89): x                                5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (5,5; 89): y                               89.0000      89.0000  ja
+basisplaat_L2.dxf                  gat op (5,5; 89): diameter                         5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (24; 19): x                                24.0000      24.0000  ja
+basisplaat_L2.dxf                  gat op (24; 19): y                                19.0000      19.0000  ja
+basisplaat_L2.dxf                  gat op (24; 19): diameter                          6.6000       6.6000  ja
+basisplaat_L2.dxf                  gat op (24; 76): x                                24.0000      24.0000  ja
+basisplaat_L2.dxf                  gat op (24; 76): y                                76.0000      76.0000  ja
+basisplaat_L2.dxf                  gat op (24; 76): diameter                          6.6000       6.6000  ja
+basisplaat_L2.dxf                  gat op (60; 19): x                                60.0000      60.0000  ja
+basisplaat_L2.dxf                  gat op (60; 19): y                                19.0000      19.0000  ja
+basisplaat_L2.dxf                  gat op (60; 19): diameter                          6.6000       6.6000  ja
+basisplaat_L2.dxf                  gat op (105; 19): x                              105.0000     105.0000  ja
+basisplaat_L2.dxf                  gat op (105; 19): y                               19.0000      19.0000  ja
+basisplaat_L2.dxf                  gat op (105; 19): diameter                         6.6000       6.6000  ja
+basisplaat_L2.dxf                  gat op (106; 5,5): x                             106.0000     106.0000  ja
+basisplaat_L2.dxf                  gat op (106; 5,5): y                               5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (106; 5,5): diameter                        5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (124; 32): x                              124.0000     124.0000  ja
+basisplaat_L2.dxf                  gat op (124; 32): y                               32.0000      32.0000  ja
+basisplaat_L2.dxf                  gat op (124; 32): diameter                         5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (124; 144): x                             124.0000     124.0000  ja
+basisplaat_L2.dxf                  gat op (124; 144): y                             144.0000     144.0000  ja
+basisplaat_L2.dxf                  gat op (124; 144): diameter                        5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (127; 99): x                              127.0000     127.0000  ja
+basisplaat_L2.dxf                  gat op (127; 99): y                               99.0000      99.0000  ja
+basisplaat_L2.dxf                  gat op (127; 99): diameter                        12.0000      12.0000  ja
+basisplaat_L2.dxf                  gat op (127; 133): x                             127.0000     127.0000  ja
+basisplaat_L2.dxf                  gat op (127; 133): y                             133.0000     133.0000  ja
+basisplaat_L2.dxf                  gat op (127; 133): diameter                       12.0000      12.0000  ja
+basisplaat_L2.dxf                  gat op (178; 100): x                             178.0000     178.0000  ja
+basisplaat_L2.dxf                  gat op (178; 100): y                             100.0000     100.0000  ja
+basisplaat_L2.dxf                  gat op (178; 100): diameter                       12.0000      12.0000  ja
+basisplaat_L2.dxf                  gat op (178; 132): x                             178.0000     178.0000  ja
+basisplaat_L2.dxf                  gat op (178; 132): y                             132.0000     132.0000  ja
+basisplaat_L2.dxf                  gat op (178; 132): diameter                       12.0000      12.0000  ja
+basisplaat_L2.dxf                  gat op (225; 45): x                              225.0000     225.0000  ja
+basisplaat_L2.dxf                  gat op (225; 45): y                               45.0000      45.0000  ja
+basisplaat_L2.dxf                  gat op (225; 45): diameter                        20.0000      20.0000  ja
+basisplaat_L2.dxf                  gat op (225; 99): x                              225.0000     225.0000  ja
+basisplaat_L2.dxf                  gat op (225; 99): y                               99.0000      99.0000  ja
+basisplaat_L2.dxf                  gat op (225; 99): diameter                        20.0000      20.0000  ja
+basisplaat_L2.dxf                  gat op (326; 45): x                              326.0000     326.0000  ja
+basisplaat_L2.dxf                  gat op (326; 45): y                               45.0000      45.0000  ja
+basisplaat_L2.dxf                  gat op (326; 45): diameter                        20.0000      20.0000  ja
+basisplaat_L2.dxf                  gat op (326; 99): x                              326.0000     326.0000  ja
+basisplaat_L2.dxf                  gat op (326; 99): y                               99.0000      99.0000  ja
+basisplaat_L2.dxf                  gat op (326; 99): diameter                        20.0000      20.0000  ja
+basisplaat_L2.dxf                  gat op (392; 32): x                              392.0000     392.0000  ja
+basisplaat_L2.dxf                  gat op (392; 32): y                               32.0000      32.0000  ja
+basisplaat_L2.dxf                  gat op (392; 32): diameter                         5.5000       5.5000  ja
+basisplaat_L2.dxf                  gat op (392; 144): x                             392.0000     392.0000  ja
+basisplaat_L2.dxf                  gat op (392; 144): y                             144.0000     144.0000  ja
+basisplaat_L2.dxf                  gat op (392; 144): diameter                        5.5000       5.5000  ja
+basisplaat_L2.dxf                  aantal zeskanten                                   0.0000       0.0000  ja
+basisplaat_L2.dxf                  netto oppervlakte DXF tegenover formule build_plaat.py (mm2)   42957.4638   42957.4638  ja
+basisplaat_L2.dxf                  netto oppervlakte DXF tegenover bovenvlak BREP (mm2)   42957.4638   42957.4638  ja
+basisplaat_L3_onder.brep           nulpunt BREP x min = B[0] uit build_plaat.py    -250.0000    -250.0000  ja
+basisplaat_L3_onder.brep           nulpunt BREP y min = B[2]                        -72.0000     -72.0000  ja
+basisplaat_L3_onder.brep           dikte                                              6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            nulpunt: x min van de buitencontour                0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            nulpunt: y min van de buitencontour                0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            totale lengte (x)                                398.0000     398.0000  ja
+basisplaat_L3_onder.dxf            totale breedte (y)                               150.0000     150.0000  ja
+basisplaat_L3_onder.dxf            linkerrand slotgedeelte (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            rechterrand liergedeelte onderaan (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            einde van de sleuf (x): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            onderrand slotgedeelte (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            bovenrand liergedeelte (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            sleuf onderkant (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            sleuf bovenkant (y): aanwezig als rechte zijde       0.0000       0.0000  ja
+basisplaat_L3_onder.dxf            sleuf: lengte                                     64.0000      64.0000  ja
+basisplaat_L3_onder.dxf            sleuf: breedte                                    17.0000      17.0000  ja
+basisplaat_L3_onder.dxf            sleuf: afstand tot de bovenrand                   25.5000      25.5000  ja
+basisplaat_L3_onder.dxf            aantal afrondingen in de buitencontour             6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L3_onder.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L3_onder.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L3_onder.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L3_onder.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L3_onder.dxf            afronding: straal                                  6.0000       6.0000  ja
+basisplaat_L3_onder.dxf            afronding: hoek                                   90.0000      90.0000  ja
+basisplaat_L3_onder.dxf            aantal ronde gaten                                15.0000      15.0000  ja
+basisplaat_L3_onder.dxf            gat op (5,5; 5,5): x                               5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (5,5; 5,5): y                               5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (5,5; 5,5): diameter                        5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (5,5; 89): x                                5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (5,5; 89): y                               89.0000      89.0000  ja
+basisplaat_L3_onder.dxf            gat op (5,5; 89): diameter                         5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (106; 5,5): x                             106.0000     106.0000  ja
+basisplaat_L3_onder.dxf            gat op (106; 5,5): y                               5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (106; 5,5): diameter                        5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (124; 32): x                              124.0000     124.0000  ja
+basisplaat_L3_onder.dxf            gat op (124; 32): y                               32.0000      32.0000  ja
+basisplaat_L3_onder.dxf            gat op (124; 32): diameter                         5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (124; 144): x                             124.0000     124.0000  ja
+basisplaat_L3_onder.dxf            gat op (124; 144): y                             144.0000     144.0000  ja
+basisplaat_L3_onder.dxf            gat op (124; 144): diameter                        5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (127; 99): x                              127.0000     127.0000  ja
+basisplaat_L3_onder.dxf            gat op (127; 99): y                               99.0000      99.0000  ja
+basisplaat_L3_onder.dxf            gat op (127; 99): diameter                        12.0000      12.0000  ja
+basisplaat_L3_onder.dxf            gat op (127; 133): x                             127.0000     127.0000  ja
+basisplaat_L3_onder.dxf            gat op (127; 133): y                             133.0000     133.0000  ja
+basisplaat_L3_onder.dxf            gat op (127; 133): diameter                       12.0000      12.0000  ja
+basisplaat_L3_onder.dxf            gat op (178; 100): x                             178.0000     178.0000  ja
+basisplaat_L3_onder.dxf            gat op (178; 100): y                             100.0000     100.0000  ja
+basisplaat_L3_onder.dxf            gat op (178; 100): diameter                       12.0000      12.0000  ja
+basisplaat_L3_onder.dxf            gat op (178; 132): x                             178.0000     178.0000  ja
+basisplaat_L3_onder.dxf            gat op (178; 132): y                             132.0000     132.0000  ja
+basisplaat_L3_onder.dxf            gat op (178; 132): diameter                       12.0000      12.0000  ja
+basisplaat_L3_onder.dxf            gat op (225; 45): x                              225.0000     225.0000  ja
+basisplaat_L3_onder.dxf            gat op (225; 45): y                               45.0000      45.0000  ja
+basisplaat_L3_onder.dxf            gat op (225; 45): diameter                        20.0000      20.0000  ja
+basisplaat_L3_onder.dxf            gat op (225; 99): x                              225.0000     225.0000  ja
+basisplaat_L3_onder.dxf            gat op (225; 99): y                               99.0000      99.0000  ja
+basisplaat_L3_onder.dxf            gat op (225; 99): diameter                        20.0000      20.0000  ja
+basisplaat_L3_onder.dxf            gat op (326; 45): x                              326.0000     326.0000  ja
+basisplaat_L3_onder.dxf            gat op (326; 45): y                               45.0000      45.0000  ja
+basisplaat_L3_onder.dxf            gat op (326; 45): diameter                        20.0000      20.0000  ja
+basisplaat_L3_onder.dxf            gat op (326; 99): x                              326.0000     326.0000  ja
+basisplaat_L3_onder.dxf            gat op (326; 99): y                               99.0000      99.0000  ja
+basisplaat_L3_onder.dxf            gat op (326; 99): diameter                        20.0000      20.0000  ja
+basisplaat_L3_onder.dxf            gat op (392; 32): x                              392.0000     392.0000  ja
+basisplaat_L3_onder.dxf            gat op (392; 32): y                               32.0000      32.0000  ja
+basisplaat_L3_onder.dxf            gat op (392; 32): diameter                         5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            gat op (392; 144): x                             392.0000     392.0000  ja
+basisplaat_L3_onder.dxf            gat op (392; 144): y                             144.0000     144.0000  ja
+basisplaat_L3_onder.dxf            gat op (392; 144): diameter                        5.5000       5.5000  ja
+basisplaat_L3_onder.dxf            aantal zeskanten                                   4.0000       4.0000  ja
+basisplaat_L3_onder.dxf            zeskant op (24; 19): x                            24.0000      24.0000  ja
+basisplaat_L3_onder.dxf            zeskant op (24; 19): y                            19.0000      19.0000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (kleinste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (grootste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            zeskant op (24; 76): x                            24.0000      24.0000  ja
+basisplaat_L3_onder.dxf            zeskant op (24; 76): y                            76.0000      76.0000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (kleinste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (grootste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            zeskant op (60; 19): x                            60.0000      60.0000  ja
+basisplaat_L3_onder.dxf            zeskant op (60; 19): y                            19.0000      19.0000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (kleinste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (grootste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            zeskant op (105; 19): x                          105.0000     105.0000  ja
+basisplaat_L3_onder.dxf            zeskant op (105; 19): y                           19.0000      19.0000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (kleinste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            zeskant: sleutelwijdte (grootste)                 10.4000      10.4000  ja
+basisplaat_L3_onder.dxf            netto oppervlakte DXF tegenover formule build_plaat.py (mm2)   42719.6343   42719.6343  ja
+basisplaat_L3_onder.dxf            netto oppervlakte DXF tegenover bovenvlak BREP (mm2)   42719.6343   42719.6343  ja
+basisplaat_L3_onder controleblad   detail: zeskant heeft vlakke zijden boven en onder (y max - y min = SW)      10.4000      10.4000  ja

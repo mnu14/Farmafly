@@ -1,0 +1,109 @@
+Controle van de maten op de tekeningen tegen de BREP-geometrie (mm)
+onderdeel                          maat                                              gemeten     tekening  ok
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 lengte                                            19.4000      19.4000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 diameter (cilindervlak)                            4.0000       4.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 aantal groeven                                     2.0000       2.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 groefdiameter                                      3.2000       3.2000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 groefbreedte                                       0.6400       0.6400  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 groefbreedte                                       0.6400       0.6400  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 afstand tussen de binnenflanken van de groeven      16.0000      16.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 groef: afstand buitenflank tot eind                1.0600       1.0600  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 afvlakking: vlak 1,5 boven het hart                1.5000       1.5000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 afvlakking: hoogte over het vlak                   3.5000       3.5000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 afschuining 0,3 x 45 (2 kegels)                    2.0000       2.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 afschuining: hoek                                 45.0000      45.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 afschuining: hoek                                 45.0000      45.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 STEP: x min (eindvlak op 0)                       -0.0000       0.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 STEP: x max = lengte                              19.4000      19.4000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 STEP: y-bereik symmetrisch                         0.0000       0.0000  ja
+FF-ST-01 Pen Q (as van de pal), D-pen Ø4 × 19,4 STEP: breedte in y                                 4.0000       4.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 totale lengte                                     67.5000      67.5000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 kop: diameter                                     13.0000      13.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 kop: hoogte (cilinder + afschuining 0,5)           5.5000       5.5000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 schouder: diameter                                 8.0000       8.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 schouder: lengte                                  51.0000      51.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 draad: buitendiameter                              6.0000       6.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 draad: lengte vanaf de schouder                   11.0000      11.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 draaduitloop: diameter                             4.9000       4.9000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 draaduitloop: breedte                              1.5000       1.5000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 sleuf: breedte                                     1.6000       1.6000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 sleuf: diepte (bodemvlak gevonden)                 1.0000       1.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 STEP: x min (eindvlak op 0)                       -0.0000       0.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 STEP: x max = lengte                              67.5000      67.5000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 STEP: y-bereik symmetrisch                         0.0000       0.0000  ja
+FF-ST-02 Vangpen, schouderbout Ø8 × 51, M6 STEP: breedte in y                                13.0000      13.0000  ja
+FF-ST-03                           as searrol en as rol touw-sear: zelfde volume     798.2263     798.2263  ja
+FF-ST-03                           as searrol en as rol touw-sear: zelfde lengte      16.0000      16.0000  ja
+FF-ST-03 (114.brep, as rol touw-sear) lengte (omhullende langs de as)                   16.0000      16.0000  ja
+FF-ST-03 (114.brep, as rol touw-sear) afstand tussen de 2 eindvlakken                   16.0000      16.0000  ja
+FF-ST-03 (114.brep, as rol touw-sear) diameter (cilindervlak)                            8.0000       8.0000  ja
+FF-ST-03 (114.brep, as rol touw-sear) afschuining 1: hoek                               45.0000      45.0000  ja
+FF-ST-03 (114.brep, as rol touw-sear) afschuining 1: lengte langs de as                  0.5000       0.5000  ja
+FF-ST-03 (114.brep, as rol touw-sear) afschuining 2: hoek                               45.0000      45.0000  ja
+FF-ST-03 (114.brep, as rol touw-sear) afschuining 2: lengte langs de as                  0.5000       0.5000  ja
+FF-ST-03 (114.brep, as rol touw-sear) lengte cilindervlak = L - 2c                      15.0000      15.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 lengte (omhullende langs de as)                   16.0000      16.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 afstand tussen de 2 eindvlakken                   16.0000      16.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 diameter (cilindervlak)                            8.0000       8.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 afschuining 1: hoek                               45.0000      45.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 afschuining 1: lengte langs de as                  0.5000       0.5000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 afschuining 2: hoek                               45.0000      45.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 afschuining 2: lengte langs de as                  0.5000       0.5000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 lengte cilindervlak = L - 2c                      15.0000      15.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 STEP: x min (eindvlak op 0)                       -0.0000       0.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 STEP: x max = lengte                              16.0000      16.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 STEP: y-bereik symmetrisch                         0.0000       0.0000  ja
+FF-ST-03 As searrol en as rol touw-sear Ø8 × 16 STEP: breedte in y                                 8.0000       8.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    lengte (omhullende langs de as)                   55.0000      55.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    afstand tussen de 2 eindvlakken                   55.0000      55.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    diameter (cilindervlak)                            8.0000       8.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    afschuining 1: hoek                               45.0000      45.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    afschuining 1: lengte langs de as                  0.5000       0.5000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    afschuining 2: hoek                               45.0000      45.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    afschuining 2: lengte langs de as                  0.5000       0.5000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    lengte cilindervlak = L - 2c                      54.0000      54.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    STEP: x min (eindvlak op 0)                       -0.0000       0.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    STEP: x max = lengte                              55.0000      55.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    STEP: y-bereik symmetrisch                         0.0000       0.0000  ja
+FF-ST-04 Veiligheidspin Ø8 × 55    STEP: breedte in y                                 8.0000       8.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 lengte (omhullende langs de as)                   49.5000      49.5000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 afstand tussen de 2 eindvlakken                   49.5000      49.5000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 diameter (cilindervlak)                            8.0000       8.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 005.brep: onderkant vanaf het onderste eind van de staaf       6.0000       6.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 005.brep: hoogte                              6.0000       6.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 005.brep: gat = Ø8 (M8), zelfde as als de staaf       8.0000       8.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 005.brep: hartafstand tot de staaf            0.0000       0.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 005.brep: sleutelwijdte in het model         12.8172      12.8170  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 006.brep: onderkant vanaf het onderste eind van de staaf      24.0000      24.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 006.brep: hoogte                              6.0000       6.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 006.brep: gat = Ø8 (M8), zelfde as als de staaf       8.0000       8.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 006.brep: hartafstand tot de staaf            0.0000       0.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 moer 006.brep: sleutelwijdte in het model         12.8172      12.8170  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 afstand tussen de moeren (klemdikte)              12.0000      12.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 STEP: x min (eindvlak op 0)                        0.0000       0.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 STEP: x max = lengte                              49.5000      49.5000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 STEP: y-bereik symmetrisch                         0.0000       0.0000  ja
+FF-ST-05 Aanslagstaaf touwlossing, draadstang M8 × 49,5 STEP: breedte in y                                 8.0000       8.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 lengte                                            69.5000      69.5000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 diameter pen                                       5.0000       5.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 diameter dwarsgat                                  2.0000       2.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 knopeind ligt op y = 125 (plaats van de knop)     125.0000     125.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 dwarsgat: afstand tot het knopeind                20.0000      20.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 dwarsgat: afstand tot het andere eind             49.5000      49.5000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 dwarsgat: afstand tussen as van het gat en as van de pen       0.0000       0.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 dwarsgat: hoek met de as van de pen               90.0000      90.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 dwarsgat loopt helemaal door (lengte van het gatvlak >= diameter pen)       5.0000       5.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 dwarspen ligt op de as van het dwarsgat            0.0000       0.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 STEP: x min (eindvlak op 0)                       -0.0000       0.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 STEP: x max = lengte                              69.5000      69.5000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 STEP: y-bereik symmetrisch                         0.0000       0.0000  ja
+FF-ST-06 Steekpen van de trommel Ø5 × 69,5 STEP: breedte in y                                 5.0000       5.0000  ja
+FF-ST-07                           dwarspen steekt aan beide kanten even ver uit (midden op de as van de pen)    -178.0000    -178.0000  ja
+FF-ST-07                           uitsteek per kant = (12 - 5) / 2                   3.5000       3.5000  ja
+FF-ST-07 Dwarspen Ø2 × 12          lengte (omhullende langs de as)                   12.0000      12.0000  ja
+FF-ST-07 Dwarspen Ø2 × 12          afstand tussen de 2 eindvlakken                   12.0000      12.0000  ja
+FF-ST-07 Dwarspen Ø2 × 12          diameter (cilindervlak)                            2.0000       2.0000  ja
+FF-ST-07 Dwarspen Ø2 × 12          STEP: x min (eindvlak op 0)                       -0.0000       0.0000  ja
+FF-ST-07 Dwarspen Ø2 × 12          STEP: x max = lengte                              12.0000      12.0000  ja
+FF-ST-07 Dwarspen Ø2 × 12          STEP: y-bereik symmetrisch                         0.0000       0.0000  ja
+FF-ST-07 Dwarspen Ø2 × 12          STEP: breedte in y                                 2.0000       2.0000  ja
