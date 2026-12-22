@@ -26,6 +26,7 @@ Heringedeeld op 14 december 2026. Er is alleen verplaatst of gekopieerd, niets v
 | Onderzoek: wat moeten we doen voor januari | `OV2_Lier/Onderzoek/` |
 | Werktekeningen voor de werkplaats (7 stalen delen + 3 controlebladen basisplaat) | `Werktekeningen_werkplaats_v3/` |
 | **Alles om te printen, per printplaat** (8 platen, 3MF + STL, rood = support; nagekeken tegen de assemblies) | `Printplaten/` |
+| **Code voor de Arduino** (meting van de liermotor, lier en slot, met toestandsdiagram en aansluitingen) | `Software/` |
 | Volledige trebuchet **v3** (met slot v13, lier v4 en basisplaat). **Let op:** de koppeling van de lier botst met het rechter zijframe, zie de LEESMIJ daar | `Trebuchet_volledig_v3/` |
 | Fusion-scripts (joints, foto, animatie), ook `Treb13_1_Joints` voor v13 | `Fusion_scripts/` |
 | Video's van de werking | `Videos/` |

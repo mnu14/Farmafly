@@ -8,6 +8,7 @@ Deze repository bevat het actuele ontwerp van de GIP van Manu (TWE): een trebuch
   - `OV1_Releasesysteem/`: armslot v13 rev. B en kruisboogslot v4
   - `OV2_Lier/`: lier v4, basisplaat v3 en testopstelling
   - `Printplaten/`: 8 platen om te printen
+  - `Software/`: code voor de Arduino (meting van de liermotor, lier en slot). Nog niet op de hardware getest; stroomgrens en spantijd zijn startwaarden.
   - `Werktekeningen_werkplaats_v3/`, `Fusion_scripts/`
 - Assembly van slot en lier samen: `OV2_Lier/Lier_v4_en_slot_op_basisplaat_v3/Slot_v13_en_Lier_v4_op_basisplaat.step`.
 - De volledige trebuchet (frame, balk, bak) tekenen Manu en zijn partner zelf. Maak daar geen model van. `Trebuchet_volledig_v3` staat daarom alleen op de Mac, ook al noemt `00_LEESMIJ.md` die map.
